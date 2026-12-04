@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madras- Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="Dashboard">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <a href="#" class="logo">
+            <span class="logo-icon">M</span>
+            <span>Madras</span>
+          </a>
+          <label for="nav-toggle" class="close-nav">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#" class="sidebar-nav active">Dashboard</a>
+          <a href="#" class="sidebar-nav">Analytics</a>
+          <a href="#" class="sidebar-nav"
+            >Orders <span class="badge">12</span></a
+          >
+          <a href="#" class="sidebar-nav">Customers</a>
+          <a href="#" class="sidebar-nav">Products</a>
+          <a href="#" class="sidebar-nav">Settings</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="#" class="sidebar-nav">Signout</a>
+        </div>
+      </aside>
+      <label for="nav-toggle" class="overlay"></label>
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <label
+            for="nav-toggle"
+            class="hamburger"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input
+            type="search"
+            class="search-input"
+            placeholder="Searching orders..."
+          />
+        </div>
+        <div class="top-bar-right">
+          <button class="notification" type="button" aria-label="Notifications">
+            <span class="notification-icon">🔔</span>
+            <span class="notification-badge">3</span>
+          </button>
+          <div class="user-profile">
+            <div class="avatar">MJ</div>
+            <div class="user-info">
+              <span class="user-name">Mona Jain</span>
+              <span class="user-role"> Admin Controller</span>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="content">
+        <div class="content-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p class="content-subtitle">
+              Welcome to the Madras Admin Dashboard
+            </p>
+          </div>
+          <button class="primary-button" type="button">Download CSV</button>
+        </div>
+        <section class="cards-grid">
+          <div class="card">
+            <div class="card-top">
+              <span class="card-label">Total Revenue</span>
+              <span class="tag up">+11.2%</span>
+            </div>
+            <p class="card-num">$54,820</p>
+            <span class="card-sub">Compared to $48,290 last month</span>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-label">Total Orders</span>
+              <span class="tag up">+6.4%</span>
+            </div>
+            <p class="card-num">1,284</p>
+            <span class="card-sub">94 orders pending shipment</span>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-label">New Customers</span>
+              <span class="tag down">-2.1%</span>
+            </div>
+            <p class="card-num">348</p>
+            <span class="card-sub">Down slightly from last week</span>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-label">Conversion Rate</span>
+              <span class="tag up">+0.8%</span>
+            </div>
+            <p class="card-num">3.94%</p>
+            <span class="card-sub">Desktop traffic leading at 4.3%</span>
+          </div>
+        </section>
+        <section class="mid-grid">
+          <div class="box">
+            <div class="box-header">
+              <h2>Monthly Sales</h2>
+              <span class="muted">Jul – Dec 2026</span>
+            </div>
+            <div class="chart">
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar" style="height: 48%"></div>
+                </div>
+                <span>Jul</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar" style="height: 62%"></div>
+                </div>
+                <span>Aug</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar" style="height: 55%"></div>
+                </div>
+                <span>Sep</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar" style="height: 76%"></div>
+                </div>
+                <span>Oct</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar teal" style="height: 70%"></div>
+                </div>
+                <span>Nov</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-bg">
+                  <div class="bar accent" style="height: 92%"></div>
+                </div>
+                <span>Dec</span>
+              </div>
+            </div>
+            <div class="mini-stats">
+              <div>
+                <span class="muted">Avg. Order</span>
+                <strong>$142.50</strong>
+              </div>
+              <div>
+                <span class="muted">On-Time Delivery</span>
+                <strong>97.8%</strong>
+              </div>
+              <div>
+                <span class="muted">Refund Rate</span>
+                <strong>1.6%</strong>
+              </div>
+            </div>
+          </div>
+          <div class="box">
+            <div class="box-header">
+              <h2>Activity</h2>
+              <a href="#" class="link">See all</a>
+            </div>
+
+            <ul class="feed">
+              <li>
+                <span class="feed-dot accent"></span>
+                <div>
+                  <p><strong>Order #4092</strong> placed by Diya ($420.00)</p>
+                  <small>6 mins ago</small>
+                </div>
+              </li>
+              <li>
+                <span class="feed-dot teal"></span>
+                <div>
+                  <p><strong>Payout sent</strong> — $9,410 deposited to bank</p>
+                  <small>1 hour ago</small>
+                </div>
+              </li>
+              <li>
+                <span class="feed-dot warn"></span>
+                <div>
+                  <p>
+                    <strong>Low stock</strong> on Linen Table Runner (4 left)
+                  </p>
+                  <small>4 hours ago</small>
+                </div>
+              </li>
+              <li>
+                <span class="feed-dot"></span>
+                <div>
+                  <p><strong>Sandhya</strong> updated shipping rates</p>
+                  <small>Yesterday</small>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="box">
+          <div class="box-header">
+            <h2>Recent Orders</h2>
+            <button class="btn-outline" type="button">Filter</button>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Customer</th>
+                  <th>Date</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="bold">#4092</td>
+                  <td>Sandhya</td>
+                  <td>Dec 01, 2026</td>
+                  <td class="bold">$420.00</td>
+                  <td><span class="pill paid">Paid</span></td>
+                </tr>
+                <tr>
+                  <td class="bold">#4091</td>
+                  <td>Divya</td>
+                  <td>Dec 01, 2026</td>
+                  <td class="bold">$185.50</td>
+                  <td><span class="pill pending">Pending</span></td>
+                </tr>
+                <tr>
+                  <td class="bold">#4090</td>
+                  <td>Farooq</td>
+                  <td>Nov 30, 2026</td>
+                  <td class="bold">$910.00</td>
+                  <td><span class="pill paid">Paid</span></td>
+                </tr>
+                <tr>
+                  <td class="bold">#4089</td>
+                  <td>Swathi</td>
+                  <td>Nov 29, 2026</td>
+                  <td class="bold">$64.00</td>
+                  <td><span class="pill failed">Failed</span></td>
+                </tr>
+                <tr>
+                  <td class="bold">#4088</td>
+                  <td>Rory</td>
+                  <td>Nov 28, 2026</td>
+                  <td class="bold">$312.00</td>
+                  <td><span class="pill paid">Paid</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <span>&copy; 2026 Madra Store</span>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Help Center</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
